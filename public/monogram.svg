@@ -1,0 +1,17 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Larry To Monogram</title>
+  <desc id="desc">Cursive LT monogram in a framed square.</desc>
+  <rect x="1" y="1" width="158" height="158" rx="12" stroke="currentColor" stroke-width="2"/>
+  <g
+    fill="none"
+    stroke="currentColor"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M46 50C41 72 42 94 49 116C60 124 74 123 87 113"/>
+    <path d="M90 56C106 47 126 46 145 53"/>
+    <path d="M120 52C116 72 116 93 120 116"/>
+    <path d="M110 92C121 99 133 100 145 95"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">LT favicon</title>
+  <desc id="desc">Outlined square with dark cursive LT monogram.</desc>
+  <rect x="1" y="1" width="62" height="62" rx="8" fill="none" stroke="#0f0f10" stroke-width="2"/>
+  <text
+    x="32"
+    y="42"
+    text-anchor="middle"
+    fill="#0f0f10"
+    font-size="31"
+    font-family="Times New Roman, Cambria Math, serif"
+    font-style="normal"
+    font-weight="600"
+    letter-spacing="-0.4"
+  >ℒ𝒯</text>
+</svg>

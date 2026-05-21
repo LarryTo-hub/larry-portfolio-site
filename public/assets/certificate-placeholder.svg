@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="320" viewBox="0 0 512 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#232326"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="320" fill="url(#bg)" rx="24"/>
+  <text x="50%" y="45%" text-anchor="middle" font-size="40" font-family="Bodoni Moda,serif" fill="#fff" font-weight="700">Credential Image</text>
+  <text x="50%" y="60%" text-anchor="middle" font-size="20" font-family="Manrope,sans-serif" fill="#d1d5db">Drop your certificate file into public/assets</text>
+</svg>
+  <rect width="1200" height="800" fill="#101010" />
+  <rect x="48" y="48" width="1104" height="704" rx="16" fill="none" stroke="#d8d8d8" stroke-width="2" />
+  <text x="600" y="300" fill="#f2f2f2" text-anchor="middle" font-family="Georgia, serif" font-size="66">Credential Image</text>
+  <text x="600" y="380" fill="#bdbdbd" text-anchor="middle" font-family="Arial, sans-serif" font-size="34">Drop your certificate file into public/assets</text>
+</svg>
