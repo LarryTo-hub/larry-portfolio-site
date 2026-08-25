@@ -85,6 +85,16 @@ export const projects: Project[] = [
     stack: ["TypeScript", "Interactive AI", "Rapid Prototyping"],
     href: "https://github.com/TalkingJupiter/AI_Interactive_Practice_LAB",
   },
+  {
+    title: "Fa26 MSDS Weekly Schedule",
+    subtitle: "Agentic AI Study Planner",
+    summary:
+      "A 16-week interactive planner for my UT Austin M.S. in Data Science courses, built by directing an agentic AI (Perplexity Computer) to extract every lecture and deadline from Canvas, verify coverage, and design the site.",
+    impact:
+      "Turned 5 courses' worth of scattered Canvas content into a single verified, day-by-day study schedule with zero dropped lectures across 114 lectures and 33 deadlines.",
+    stack: ["Agentic AI", "JavaScript", "HTML/CSS", "Data Visualization"],
+    href: "https://github.com/LarryTo-hub/Fa26-MSDS-Weekly-Schedule",
+  },
 ];
 
 export const experiences: ExperienceItem[] = [
